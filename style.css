@@ -730,6 +730,18 @@ h3 {
   background: var(--white);
 }
 
+.table-wrap caption {
+  padding: 14px 12px;
+  color: var(--ink-soft);
+  text-align: left;
+  font-size: 0.9rem;
+}
+
+.table-wrap:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
 table {
   width: 100%;
   min-width: 980px;
