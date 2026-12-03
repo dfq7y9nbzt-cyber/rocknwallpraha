@@ -246,6 +246,43 @@ h3 {
   border-bottom: 1px solid rgba(63, 118, 84, 0.25);
 }
 
+.registration-notice,
+.registration-notice div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 20px;
+}
+
+.registration-notice {
+  justify-content: space-between;
+}
+
+.registration-notice a {
+  font-weight: 700;
+}
+
+#druhe-pololeti {
+  scroll-margin-top: 100px;
+}
+
+.semester-details {
+  margin: 24px 0;
+  padding: 14px 0;
+  border-block: 1px solid var(--line);
+}
+
+.semester-details summary {
+  cursor: pointer;
+  color: var(--accent-dark);
+  font-weight: 700;
+}
+
+.semester-details .table-section,
+.semester-details .section-head {
+  margin-top: 14px;
+}
+
 .section {
   padding: clamp(54px, 8vw, 96px) clamp(18px, 4vw, 56px);
 }
