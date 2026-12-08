@@ -1,2 +1,9 @@
 .DS_Store
 Thumbs.db
+
+# Interní podklady a pracovní výstupy nepatří na veřejný web.
+/scripts/
+/vystupy/
+/outputs/
+/podani-cssz/
+/tmp/
